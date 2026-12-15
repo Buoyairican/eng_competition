@@ -58,7 +58,9 @@ export default defineSlide({
     video = el('video', 'iv-video', box)
     video.preload = 'auto'
     video.playsInline = true
-    for (const [src, type] of [[`media/${FILE}.webm`, 'video/webm'], [`media/${FILE}.mp4`, 'video/mp4']] as const) {
+    // First the team's own export, its picture untouched (no second compression); the smaller WebM only for a browser
+    // that cannot play H.264.
+    for (const [src, type] of [[`media/${FILE}.mp4`, 'video/mp4'], [`media/${FILE}.webm`, 'video/webm']] as const) {
       const s = el('source', '', video)
       s.src = src
       s.type = type
