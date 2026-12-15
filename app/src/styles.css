@@ -382,8 +382,9 @@
   text-shadow: 0 0 60px rgba(223, 243, 255, 0.55);
 }
 .fz-ghost { color: transparent; text-shadow: none; -webkit-text-stroke: 2px rgba(223, 243, 255, 0.55); }
-.fz-quote { position: absolute; left: 0; right: 0; top: 596px; text-align: center; }
-.fz-line { font: 700 52px/1.15 var(--sans); color: var(--ice-4); letter-spacing: -0.015em; }
+/* inside the viewfinder, clear of the narrator's photo on the right: a long line wraps on two balanced lines */
+.fz-quote { position: absolute; left: 430px; right: 430px; top: 584px; text-align: center; }
+.fz-line { font: 700 52px/1.15 var(--sans); color: var(--ice-4); letter-spacing: -0.015em; text-wrap: balance; }
 .fz-who { margin-top: 18px; font: 800 18px/1 var(--sans); letter-spacing: 0.3em; text-transform: uppercase; color: rgba(223, 243, 255, 0.75); }
 
 /* ---------------------------------------------------------------- expert: card, media, subtitles, lesson */
