@@ -285,6 +285,8 @@
 .tile { position: relative; flex: none; width: 160px; height: 214px; border-radius: 6px; overflow: hidden; background: var(--bg-3);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55); }
 .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+/* Aya Ennafkha's photo is a close square ID photo: in the tall tiles it is shown whole (not cropped closer), at the top, so her face sits level with the others' above the caption */
+.tile img[src$='aya-nafkha.jpg'] { object-fit: contain; object-position: center top; background: linear-gradient(90deg, #beb2a2, #c4b9a7); }
 .tile-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 46px 12px 12px;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.94) 0%, rgba(0, 0, 0, 0.7) 45%, rgba(0, 0, 0, 0) 100%); }
 .tile-name { font: 700 18px/1.12 var(--sans); color: #fff; letter-spacing: -0.01em; }
