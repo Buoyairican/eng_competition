@@ -9,7 +9,7 @@ import { Dust, drawFrost, grainTile } from './textures'
  * blinds, a passing car's headlights, dust in the light, and the ice of a freeze). Over them, the HUD (scene, clock,
  * lessons). Slides say which state the world must be in; the world knows how to get there from where it is.
  */
-export type Mode = 'preshow' | 'title' | 'intro' | 'acting' | 'frozen' | 'media' | 'part2' | 'wrapped' | 'final' | 'credits'
+export type Mode = 'preshow' | 'title' | 'intro' | 'acting' | 'frozen' | 'media' | 'part2' | 'wrapped' | 'final' | 'outro' | 'credits'
 
 /**
  * Seconds a part screen (« Part 1 · Candidate 1 », with the cast) stays before the photos fly to their corners and
@@ -83,6 +83,9 @@ function look(mode: Mode): Look {
       return { ...base, warm: 1, blindsNight: 0, blindsWarm: 1, sweep: 0, scene: 1, clock: 1, board: 1, clockRuns: true, dust: WARM_DUST, dustBoost: 1.5, cast: 1 }
     case 'final':
       return { ...base, blindsNight: 0.25, sweep: 0, spot: 1, board: 1 }
+    case 'outro':
+      // The last freeze: the same ice as in the play, with no scene, timer, lessons or cast on top.
+      return { ...base, flood: 0.9, frost: 1, frostR: 50, motion: false, dust: ICE_DUST, dustBoost: 1.6 }
     case 'credits':
       return { ...base, blindsNight: 0.7 }
   }
@@ -255,6 +258,7 @@ export class World {
     else if (from.mode === 'frozen' && s.mode === 'media') tl = this.toMedia()
     else if (from.mode === 'acting' && s.mode === 'part2') tl = this.toPart2(s)
     else if ((from.mode === 'part2' || from.mode === 'wrapped') && s.mode === 'final') tl = this.toFinal()
+    else if (s.mode === 'outro') tl = this.toOutro(s)
     else tl = this.apply(s, 0.9)
     this.pending = tl
     return tl
@@ -313,6 +317,18 @@ export class World {
     }, 0)
     tl.to([this.sceneBlock.el, this.clock.el], { opacity: 1, scale: 1, duration: 0.2 }, 0)
     tl.to(this.board.el, { opacity: 0, x: 30, duration: 0.35, ease: 'power2.in' }, 0.05)
+    return tl
+  }
+
+  /** The last freeze, before the credits: the same white flash and ice as a scene freeze, on the empty room. */
+  private toOutro(s: WorldState): gsap.core.Timeline {
+    const L = look('outro')
+    const tl = this.apply(s, 0)
+    // apply()'s sets run first on the timeline's first tick; these, added after them, win.
+    tl.set(this.flash, { opacity: 0.92 }, 0)
+    tl.to(this.flash, { opacity: 0, duration: 0.55, ease: 'power2.out' }, 0.04)
+    tl.set(this.frost, { opacity: 1, '--frost': '96%' }, 0)
+    tl.to(this.frost, { '--frost': `${L.frostR}%`, duration: 1.6, ease: 'expo.out' }, 0)
     return tl
   }
 

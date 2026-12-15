@@ -6,7 +6,8 @@ tonight’s cast, an animated prologue (Ayoub and Aya get ready the same morning
 roles of the candidate, the Narrator and the five jurors stay on screen while you act, with a real timer. When the
 Narrator says **“Freeze!”**, the screen turns to ice with a sound, a professional answers in a video or voice note with
 subtitles, the lesson goes on the board, and the room thaws. At the end, the psychologist’s verdict comes as a
-« wrapped » story: one card per juror, with the numbers counting up.
+« wrapped » story in loud flat colours: one card per juror with the numbers counting up, the two candidates as a top
+list, and a summary card. The duo at the end closes on one last freeze, then the cast & crew.
 
 ![The key screens](preview.jpg)
 
@@ -45,7 +46,7 @@ below (no internet needed, and full screen always works).
 Keep the folder together: `index.html` needs the `media/` folder next to it. Copy the whole `presentation/` folder to
 the USB key and the second device.
 
-### The 27 clicks
+### The 28 clicks
 
 The clicker is a Bluetooth mouse: **left click = forward, right click = back**. The pointer hides by itself. The
 Narrator clicks on her own words; during the verdict, whoever holds the mouse clicks on Youssef’s words.
@@ -58,12 +59,13 @@ Narrator clicks on her own words; during the verdict, whoever holds the mouse cl
 | 4, 6 … 16 | Imane’s last words before the video (“Let’s hear how a professional sees it.”) | **the question** of the scene (7 s, then it moves on by itself) → who is speaking → clip with subtitles → the lesson → it flies onto the board → **unfreeze sound, the room thaws by itself** |
 | 17 | Imane: “Ladies and gentlemen… meet our second candidate, Aya.” | « Candidate 2 »: morning light, Aya’s photo replaces Ayoub’s, the timer starts again from 0, her lessons are checked |
 | 18 | Youssef: “Now, I will speak.” | **The panel, wrapped**: the colours change |
-| 19–22 | Youssef: “Aya, you cut Ayoub off eleven times.” · “Salah, you looked at your phone…” · “Siham, you judged Ayoub…” · “Salma, you led the jury.” | one card per juror: photo, the number counting up, what they did, a tip |
-| 23 | Youssef: “The candidate Aya did well. Hire her.” | the two candidates: hire her · he deserved a fair chance |
-| 24 | Youssef: “Next time, read the CVs first.” | the five rules for a fair jury, then his last line. Stays up during the last scene |
-| 25 | Imane: “…the candidates were not the only ones being interviewed.” | “Who is really being interviewed?”, the lessons in two rows; the jury’s light up |
-| 26 | Imane: “Scan these codes.” | **Keep practising**: 3 accounts to follow and 3 websites, each with a QR code |
-| 27 | after the bow | cast & crew |
+| 19–22 | Youssef: “Aya, you cut Ayoub off eleven times.” · “Salah, you looked at your phone…” · “Siham, you judged Ayoub…” · “Salma, you led the jury.” | one card per juror, each in its own colour: photo, the number counting up, what they did, a tip |
+| 23 | Youssef: “The candidate Aya did well. Hire her.” | Youssef’s top candidates: 1 Aya, hire her · 2 Ayoub, he deserved a fair chance |
+| 24 | Youssef: “Next time, read the CVs first.” | the summary card: the five rules for a fair jury, the panel in numbers, then his last line. Stays up until the duo starts |
+| 25 | Imane (the duo begins): “Well… two candidates, one panel, two very different stories.” | “Who is really being interviewed?”, the lessons in two rows; the jury’s light up |
+| 26 | Imane: “Instead, we’ve brought you something more useful.” | **Keep practising**: 3 accounts to follow and 3 websites, each with a QR code |
+| 27 | Imane: **“FREEZE!”** (right after Youssef’s “We’ll call you.”) | the last freeze: flash, freeze sound, ice, « We’ll call you. » |
+| 28 | Imane: “Some things never change. Thank you, everyone!” | unfreeze sound and the cast & crew, for the bow |
 
 The unfreeze sound is the actors’ cue: lower the hand when it starts, act again when it fades. The scene name in the
 corner moves to the next scene by itself after the last lines of each scene.
@@ -155,7 +157,7 @@ double-press guard and a stage hook for layers that live across slides. Everythi
 | Where | What |
 |---|---|
 | `app/content/` | the script’s scenes, questions and lessons, the seven professionals, the cast and its photos (`cast.ts`), the verdict cards (`verdict.ts`), the resources, the voice waveforms |
-| `app/slides/` | the 37 screens: « Who’s watching? », title page, prologue video, Part 1, (freeze, question, professional) ×7, Part 2, the 7 verdict cards, final question, resources, credits |
+| `app/slides/` | the 37 screens: « Who’s watching? », title page, prologue video, Part 1, (freeze, question, professional) ×7, Part 2, the 7 verdict cards, final question, resources, the last freeze, credits |
 | `app/src/world/` | the room (night, ice, morning light, dust, frost) and the HUD (scene, timer, lesson board, the cast’s photos in `cast.ts`) |
 | `app/src/media/` | the clip player and the subtitles |
 | `app/src/sound.ts` | the freeze, unfreeze, door slam and verdict « pop » sounds, made in code |

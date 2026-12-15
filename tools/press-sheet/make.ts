@@ -72,14 +72,15 @@ const after = `
     <p class="note">Whoever holds the mouse clicks on <b>Youssef’s</b> words. 7 clicks, one per card.</p>
     ${press('Youssef stands up:', `<b>“${esc(verdictIntro.cue)}”</b>`, '« The panel, wrapped. » The colours change.')}
     ${jurors.map((j) => press(`Youssef, to ${esc(people[j.who].name)}:`, `<b>“${esc(j.cue)}”</b>`, `${esc(people[j.who].name)}’s card: the number counts up.`)).join('')}
-    ${press('Youssef, to the audience:', `<b>“${esc(verdictEnd.cue)}”</b>`, 'The two candidates.')}
-    ${press('Youssef, closing his notebook:', `<b>“${esc(verdictRules.cue)}”</b>`, 'The rules for a fair jury; his last line comes by itself. It stays up during the last scene.')}
+    ${press('Youssef, to the audience:', `<b>“${esc(verdictEnd.cue)}”</b>`, 'Youssef’s top candidates: 1 Aya, 2 Ayoub.')}
+    ${press('Youssef, closing his notebook:', `<b>“${esc(verdictRules.cue)}”</b>`, 'The summary card: the rules for a fair jury and the panel in numbers; his last line comes by itself. It stays up until the duo starts.')}
   </section>
   <section class="block">
-    <h3><span>Finale</span> Your last words</h3>
-    ${press('“Two candidates. One panel. Two very different stories. And you know what?', `<b>“${esc(narratorCues.finale)}”</b>`, '« Who is really being interviewed? » The lessons for the candidate, then the jury’s light up.')}
-    ${press('“…You can train for it. Right now.', `<b>“${esc(narratorCues.resources)}”</b>`, '« Keep practising »: the accounts and websites with their QR codes. Leave it up while people scan and for the bow.')}
-    ${press('After the bow:', 'Click', 'The credits. The end.')}
+    <h3><span>Finale</span> The duo: Imane &amp; Youssef</h3>
+    ${press('Imane steps forward:', `<b>“${esc(narratorCues.finale)}”</b>`, '« Who is really being interviewed? » The lessons for the candidate, then the jury’s light up.')}
+    ${press('Imane:', `<b>“${esc(narratorCues.resources)}”</b>`, '« Keep practising »: the accounts and websites with their QR codes. Leave it up while people scan.')}
+    ${press('Youssef: “We’ll call you.” Imane:', `<b>“${esc(narratorCues.outroFreeze)}”</b>`, 'The last freeze: flash, freeze sound, ice, « We’ll call you. ». Everyone freezes, Youssef too.')}
+    ${press('Imane:', `<b>“${esc(narratorCues.credits)}”</b>`, 'The unfreeze sound and the credits, for the bow. The end.')}
   </section>`
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><title>Press sheet</title>

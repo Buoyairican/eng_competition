@@ -14,7 +14,9 @@ export interface JurorCard {
   facts: Array<{ value: string; label: string; strike?: boolean }>
   /** What to do next time, when the script gives it. */
   tip: string | null
-  /** The card's colours: two ends of the background gradient, and the ink on it. */
+  /** The same count in a few words, for the summary card at the end. */
+  summary: string
+  /** The card's colours: the flat background, its shapes, and the ink on it (a loud pair, as in a year-in-review). */
   colors: [string, string, string]
 }
 
@@ -40,7 +42,8 @@ export const jurors: JurorCard[] = [
       { value: 'She stayed calm.', label: 'Aya’s answer' },
     ],
     tip: 'Let people finish.',
-    colors: ['#ff5f1f', '#c8135f', '#fff3e8'],
+    summary: 'cut-offs',
+    colors: ['#ff4632', '#ffcff2', '#121212'],
   },
   {
     who: 'salah',
@@ -51,7 +54,8 @@ export const jurors: JurorCard[] = [
       { value: '20,000 dirhams', label: 'when you started to listen' },
     ],
     tip: null,
-    colors: ['#c4f135', '#0f9b6c', '#08200f'],
+    summary: 'phone checks',
+    colors: ['#cdf564', '#1e3264', '#121212'],
   },
   {
     who: 'siham',
@@ -62,7 +66,8 @@ export const jurors: JurorCard[] = [
       { value: 'Too young', label: 'what you thought of Aya', strike: true },
     ],
     tip: 'Look at what people can do before you make up your mind.',
-    colors: ['#ff8ccf', '#7b4dff', '#fff4fb'],
+    summary: 'minute to decide',
+    colors: ['#4100f5', '#f573a0', '#ffffff'],
   },
   {
     who: 'salma',
@@ -73,7 +78,8 @@ export const jurors: JurorCard[] = [
       { value: '0', label: 'score sheets' },
     ],
     tip: null,
-    colors: ['#1e6bff', '#14c8e8', '#f0f8ff'],
+    summary: 'minutes to decide',
+    colors: ['#9cf0e1', '#2d46b9', '#121212'],
   },
 ]
 

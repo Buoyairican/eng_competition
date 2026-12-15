@@ -2,6 +2,7 @@ import { defineSlide } from '@deck/kit'
 import { credits, everyone, madeBy } from '../content/cast'
 import { experts } from '../content/experts'
 import { el } from '../src/dom'
+import { sound } from '../src/sound'
 import { world } from '../src/world/world'
 import { howFrom } from './common'
 
@@ -9,7 +10,7 @@ import { howFrom } from './common'
 export default defineSlide({
   id: 'credits',
   claim: 'Credits: the cast, who made the play, and the professionals who answered.',
-  notes: 'After the bow. The end.',
+  notes: 'PRESS on Imane’s “Thank you, everyone!”: the unfreeze sound, everyone unfreezes and bows. The end.',
   transition: 'fade',
   build({ stage, tl }) {
     const box = el('div', 'cr', stage)
@@ -28,7 +29,8 @@ export default defineSlide({
       img.alt = ''
       const cap = el('div', 'tile-cap', c)
       el('div', 'tile-name', cap).textContent = p.fullName
-      el('div', 'tile-role', cap).textContent = p.id === 'aya-nafkha' ? `Aya Nafkha · ${p.role}` : p.id === 'imane' || p.id === 'ayoub' || p.id === 'aya-hajjaj' ? p.role : `${p.name} · ${p.role.split(' · ')[0]}`
+      // The real name, then the role only: the character's first name would just repeat it.
+      el('div', 'tile-role', cap).textContent = p.role.split(' · ')[0]!
       cards.push(c)
     }
 
@@ -66,6 +68,8 @@ export default defineSlide({
     tl.addLabel('step-0')
   },
   enter({ direction }) {
+    // From the last freeze: everyone unfreezes for the bow, with the same sound as in the play.
+    if (direction === 'forward') sound.play('unfreeze')
     world.go({ mode: 'credits', scene: 7, filled: 7 }, howFrom(direction))
   },
 })

@@ -4,7 +4,7 @@ What was decided, why, and what it costs if it is wrong.
 
 | Decision | Why | Cost if wrong |
 |---|---|---|
-| Every press is on a spoken line: the Narrator's, or Youssef's during the verdict (27 presses) | Non-professional actors; the Narrator never has to watch the others for a cue | The corner shows the next scene a few lines early or late (timed by `tailSeconds`) |
+| Every press is on a spoken line: the Narrator's, or Youssef's during the verdict (28 presses) | Non-professional actors; the Narrator never has to watch the others for a cue | The corner shows the next scene a few lines early or late (timed by `tailSeconds`) |
 | The unfreeze plays by itself after the lesson, with its sound | The sound becomes the actors' cue to move again; one press fewer | If a room needs a manual unfreeze, it is one change in `slides/expert.ts` |
 | Presses are ignored while a clip plays; Back always works | A nervous double press cannot skip a professional's answer; any press can be undone | None known; S skips a clip if really needed |
 | Night (Part 1), ice (freeze), morning (Part 2), one light from above (final) | The screen lights the room: the projector itself becomes the cold blue light the script asks for | Colours are CSS variables in `styles.css` |
@@ -35,3 +35,6 @@ What was decided, why, and what it costs if it is wrong.
 | The verdict cards use the script's own numbers (11, 4, 7, 20,000, 1 minute, 3 minutes) and words | The cards say what Youssef says, so they cannot contradict him | `content/verdict.ts` |
 | Clips 5 and 6 are cut to 1:19 and 1:12 at natural pauses, with alternate close-ups on clip 5's joins | Asked by the team (1:20 at most); a cut on a pause with a change of framing reads as an edit, not a jump | The cuts are listed in SUBTITLES.md; the originals are untouched in the team's Drive |
 | The intro's → only skips the video once it has started | The same → that opens the video would otherwise skip it at once | `slides/intro.ts` |
+| The verdict uses the visual language of a year-in-review story: one flat loud colour pair per card (black and green to open, then red, lime, electric blue, mint), a round heavy typeface (Figtree), story bars, sticker shapes and shadows, a numbered top list for the candidates and a summary card to close | Asked by the team: it must be recognised at once, as the streaming look is; flat pairs and the summary card are what people remember of it | Colours in `content/verdict.ts` and `slides/wrapped.ts`, shapes in the `.wr` block of `styles.css`; still no logo, name or sound |
+| One last freeze before the credits, on Youssef's “We'll call you.”, with the same flash, sound and ice as in the play; the credits come with the unfreeze sound | The duo at the end freezes everyone one more time: the screen follows it as it followed every freeze | `outroFreeze` in `slides/freeze.ts`, mode `outro` in `src/world/world.ts` |
+| The cast photos on the credits show the real name and the role only | The character's first name under the actor's name only repeated it | `slides/credits.ts` |

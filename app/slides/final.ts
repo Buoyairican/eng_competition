@@ -7,7 +7,7 @@ import { fadeUp, howFrom, rise } from './common'
 export default defineSlide({
   id: 'final',
   claim: 'Who is really being interviewed?',
-  notes: 'PRESS on Imane’s “…the candidates were not the only ones being interviewed.” The lessons, for the candidate and for the jury.',
+  notes: 'PRESS on Imane’s “Well… two candidates, one panel, two very different stories.” The lessons, for the candidate and for the jury.',
   transition: 'fade',
   build({ stage, tl }) {
     const box = el('div', 'center-stack fin', stage)

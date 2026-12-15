@@ -38,7 +38,7 @@ function card(parent: HTMLElement, r: Resource): HTMLElement {
 export default defineSlide({
   id: 'resources',
   claim: 'Keep practising: three accounts to follow and three sites to practise on.',
-  notes: 'PRESS on Imane’s “Scan these codes.” Leave it up while people scan, and for the bow. Next PRESS: the credits.',
+  notes: 'PRESS on Imane’s “Instead, we’ve brought you something more useful.” Leave it up while people scan. Next PRESS: Imane’s “FREEZE!”.',
   transition: 'fade',
   build({ stage, tl }) {
     const box = el('div', 'rs', stage)

@@ -127,6 +127,11 @@ export const narratorCues = {
   part2: 'Ladies and gentlemen… meet our second candidate, Aya.',
   /** Youssef stands up: the verdict begins. */
   verdict: 'Now, I will speak.',
-  finale: 'Today, the candidates were not the only ones being interviewed.',
-  resources: 'Scan these codes.',
+  /** The duo at the end (Imane and Youssef), both versions of it. */
+  finale: 'Well… two candidates, one panel, two very different stories.',
+  resources: 'Instead, we’ve brought you something more useful.',
+  /** Right after Youssef's “We'll call you.”: everyone freezes, Youssef too. */
+  outroFreeze: 'FREEZE!',
+  /** Everyone unfreezes and bows. */
+  credits: 'Some things never change. Thank you, everyone!',
 }

@@ -6,7 +6,7 @@ import preshow from './slides/preshow'
 import title from './slides/title'
 import intro from './slides/intro'
 import { partSlide } from './slides/part'
-import { freezeSlide } from './slides/freeze'
+import { freezeSlide, outroFreeze } from './slides/freeze'
 import { questionSlide } from './slides/question'
 import { expertSlide } from './slides/expert'
 import { wrappedSlides } from './slides/wrapped'
@@ -24,7 +24,7 @@ export const config: DeckConfig = {
  * The show, in order. 37 screens. The intro video, the questions and Part 1 move on by themselves; every other
  * screen is one press, on a line of the script (see the press sheet):
  *   pre-show → title → video of the morning → Part 1 → (Freeze · Question · Expert) × 7 → Part 2
- *   → the psychologist's verdict (7 cards) → final question → resources → credits
+ *   → the psychologist's verdict (7 cards) → final question → resources → last freeze → credits
  */
 export const slides: SlideDefinition[] = [
   preshow,
@@ -40,5 +40,6 @@ export const slides: SlideDefinition[] = [
   ...wrappedSlides,
   final,
   resources,
+  outroFreeze,
   credits,
 ]
