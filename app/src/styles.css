@@ -437,6 +437,30 @@
 .xp-progress i { position: absolute; inset: 0; background: var(--red); transform-origin: left center; transform: scaleX(0); }
 .xp-time { position: absolute; right: 0; bottom: -64px; font: 600 16px/1 var(--mono); letter-spacing: 0.14em; color: rgba(223, 243, 255, 0.7); }
 
+/* a video filmed upright on a phone plays inside a phone: body, side buttons, camera island */
+.xp[data-device='phone'] .xp-frame { border-radius: 40px; box-shadow: none; z-index: 1; }
+.xp-phone { position: absolute; inset: -18px; border-radius: 58px; background: linear-gradient(150deg, #3a404c 0%, #12151c 22%, #0b0d12 60%, #262b35 100%);
+  box-shadow: 0 50px 130px rgba(0, 4, 20, 0.7), 0 0 0 1px rgba(223, 243, 255, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.07), inset 0 0 0 9px #05070a; }
+.xp-phone::before, .xp-phone::after { content: ''; position: absolute; width: 5px; border-radius: 3px; background: linear-gradient(90deg, #2b303a, #4a505c); }
+.xp-phone::before { right: -5px; top: 190px; height: 104px; }
+.xp-phone::after { left: -5px; top: 150px; height: 64px; box-shadow: 0 92px 0 #3a404c; }
+.xp-island { position: absolute; left: 50%; top: 13px; z-index: 2; width: 116px; height: 32px; margin-left: -58px; border-radius: 17px; background: #04060a;
+  box-shadow: inset -9px 0 0 -4px #0f1622; }
+.xp[data-device='phone'] .xp-progress { bottom: -54px; }
+.xp[data-device='phone'] .xp-time { bottom: -88px; }
+
+/* the STAR method, drawn beside the clip as it is explained (src/star.ts) */
+.xp-star { position: absolute; left: 820px; top: 748px; width: 840px; }
+.star-h { margin-bottom: 14px; font: 700 15px/1 var(--sans); letter-spacing: 0.26em; text-transform: uppercase; color: rgba(223, 243, 255, 0.6); }
+.star-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.star-step { display: flex; flex-direction: column; gap: 8px; min-height: 220px; box-sizing: border-box; padding: 16px 18px 18px; border-radius: 18px;
+  background: rgba(223, 243, 255, 0.06); border: 1px solid rgba(223, 243, 255, 0.16); transition: background 0.35s, border-color 0.35s, box-shadow 0.35s; }
+.star-letter { display: block; font: 400 112px/0.86 var(--display); color: #fff; transform-origin: 0 80%; }
+.star-word { font: 800 21px/1 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ice-3); }
+.star-ex { margin-top: 6px; font: 600 23px/1.22 var(--sans); color: #fff; white-space: pre-line; }
+.star-step.is-lit { background: rgba(108, 192, 255, 0.2); border-color: var(--ice-3); box-shadow: 0 0 36px rgba(108, 192, 255, 0.35); }
+.star-step.is-lit .star-letter { text-shadow: 0 0 28px rgba(108, 192, 255, 0.85); }
+
 /* wide layout: landscape video, subtitles over the bottom of the picture */
 .xp[data-layout='wide'] .xp-media { left: 112px; top: 196px; width: 1152px; height: 648px; }
 .xp[data-layout='wide'] .xp-panel { left: 1328px; top: 196px; width: 480px; }

@@ -5,6 +5,7 @@ import { scenes, type Scene } from '../content/scenes'
 import { buildCard, type CardParts } from '../src/card'
 import { anySignal, el, maskedWords, run, runOr, waitOr } from '../src/dom'
 import { Player, setSkipHandler, setStepHandler } from '../src/media/player'
+import { Star } from '../src/star'
 import { sound } from '../src/sound'
 import { world, type WorldState } from '../src/world/world'
 import { CHECK_SVG } from '../src/world/hud'
@@ -39,8 +40,12 @@ export function expertSlide(scene: Scene, expert: Expert): SlideDefinition {
   let chip: HTMLElement
   let notice: HTMLElement
   let panelEl: HTMLElement
+  let star: Star | null = null
+  let phone: HTMLElement[] = []
 
   const layout = expert.media.kind === 'video' && expert.media.orientation !== 'portrait' ? 'wide' : 'side'
+  /** A video filmed upright on a phone plays inside a phone. */
+  const inPhone = expert.media.kind === 'video' && expert.media.orientation === 'portrait'
   const settled: WorldState = { mode: 'acting', scene: Math.min(scene.n + 1, scenes.length), filled: scene.n }
 
   /** Everything off screen, the clip at its start. */
@@ -49,7 +54,9 @@ export function expertSlide(scene: Scene, expert: Expert): SlideDefinition {
     gsap.killTweensOf(slideEl.querySelectorAll('*'))
     gsap.set([hero.root, media, panelEl, lessonBox, chipBox, notice], { opacity: 0, clearProps: 'transform,filter,clipPath' })
     gsap.set(chip, { clearProps: 'all' })
+    if (phone.length) gsap.set(phone, { opacity: 0, clearProps: 'transform' })
     player.reset()
+    star?.reset()
   }
 
   async function sequence(signal: AbortSignal, release: () => void): Promise<void> {
@@ -95,7 +102,11 @@ export function expertSlide(scene: Scene, expert: Expert): SlideDefinition {
     const open = gsap.timeline({ paused: true })
     open.to(hero.root, { opacity: 0, scale: 0.97, filter: 'blur(6px)', duration: 0.5, ease: 'power2.in' }, 0)
     open.set(media, { opacity: 1 }, 0.3)
-    if (expert.media.kind === 'video') {
+    if (inPhone) {
+      // The phone rises into place, then its screen lights up from the centre.
+      open.fromTo(phone, { opacity: 0, y: 60, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.9, ease: 'expo.out' }, 0.3)
+      open.fromTo(player.frame, { clipPath: 'inset(48% 48% 48% 48% round 40px)' }, { clipPath: 'inset(0% 0% 0% 0% round 40px)', duration: 0.9, ease: 'expo.inOut' }, 0.75)
+    } else if (expert.media.kind === 'video') {
       open.fromTo(player.frame, { clipPath: 'inset(48% 48% 48% 48% round 22px)' }, { clipPath: 'inset(0% 0% 0% 0% round 22px)', duration: 1.0, ease: 'expo.inOut' }, 0.3)
     } else {
       open.fromTo(player.frame, { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 1.0, ease: 'expo.out' }, 0.3)
@@ -117,7 +128,7 @@ export function expertSlide(scene: Scene, expert: Expert): SlideDefinition {
 
     // 3. The lesson, word for word from the script.
     const lesson = gsap.timeline({ paused: true })
-    lesson.to([media, panelEl, hero.root], { opacity: 0, scale: 0.97, duration: 0.6, ease: 'power2.in' }, 0)
+    lesson.to([media, panelEl, hero.root, ...(star ? [star.root] : [])], { opacity: 0, scale: 0.97, duration: 0.6, ease: 'power2.in' }, 0)
     lesson.set(lessonBox, { opacity: 1 }, 0.5)
     lesson.fromTo(lessonEyebrow, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.8, ease: 'expo.out' }, 0.55)
     rise(lesson, lessonWords, 0.65, { duration: 1.2, stagger: 0.06 })
@@ -172,6 +183,17 @@ export function expertSlide(scene: Scene, expert: Expert): SlideDefinition {
       panelEl = el('div', 'xp-panel', box)
       panel = buildCard(panelEl, expert, 'panel')
       player = new Player(media, layout === 'side' ? panelEl : null, expert, subtitlesFor(expert.media.file), waveformFor(expert.media.file))
+      if (inPhone) {
+        // The phone's body behind the screen, its camera island over it.
+        box.dataset.device = 'phone'
+        const body = el('div', 'xp-phone', media)
+        media.insertBefore(body, media.firstChild)
+        phone = [body, el('i', 'xp-island', media)]
+      }
+      if (expert.star) {
+        star = new Star(box, expert.star)
+        player.onTime = (t) => star!.update(t)
+      }
 
       lessonBox = el('div', 'xp-lesson', box)
       lessonEyebrow = el('div', 'eyebrow-mono', lessonBox)

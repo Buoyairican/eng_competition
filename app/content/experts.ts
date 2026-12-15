@@ -35,6 +35,15 @@ export interface Expert {
     photo: string | null
     linkedin: string | null
   }
+  /** Optional: the STAR method drawn beside the clip as the person explains it (all times in seconds of the clip). */
+  star?: StarBoard
+}
+
+/** The board appears at `at`; each step's letter and word at its `at`, its example at `exampleAt`; all light up at `allAt`. */
+export interface StarBoard {
+  at: number
+  steps: Array<{ letter: string; word: string; at: number; example: string; exampleAt: number }>
+  allAt: number
 }
 
 export const experts: Expert[] = [
@@ -69,16 +78,28 @@ export const experts: Expert[] = [
   {
     scene: 3,
     example: false,
-    // A screen-recorded video call: only the two video tiles are kept, shown whole.
-    media: { kind: 'video', file: 'scene-3-saifeddine-elkadiri', orientation: 'landscape', fit: 'contain', language: 'en' },
+    // Filmed upright on a phone: it plays inside a phone frame. He explains the STAR method, so it is drawn beside him,
+    // each letter when he says it (times from the words' timestamps in the clip). He says « École Nationale de
+    // l'Aviation »; the subtitle gives the school's real name, École Royale de l'Aviation.
+    media: { kind: 'video', file: 'scene-3-ilyas-ezzahrioui', orientation: 'portrait', language: 'en' },
     person: {
-      name: 'Sifeddine El Kadiri',
-      jobTitle: 'Logistics Manager',
-      company: 'Forum GENI Entreprises',
-      profile: 'Finance & Computer Science',
-      field: 'Business',
-      photo: 'saifeddine-elkadiri-photo.jpg',
-      linkedin: 'https://www.linkedin.com/in/sifeddine-e-097235390/',
+      name: 'Ilyas Ezzahrioui',
+      jobTitle: 'Data Engineer',
+      company: 'VIC DeepTech',
+      profile: 'Master’s in Big Data Analytics · Al Akhawayn University',
+      field: 'Data',
+      photo: 'ilyas-ezzahrioui-photo.jpg',
+      linkedin: 'https://www.linkedin.com/in/ilyas-ezzahrioui/',
+    },
+    star: {
+      at: 57.5,
+      steps: [
+        { letter: 'S', word: 'Situation', at: 59.4, example: 'Our pipeline\nwas weak', exampleAt: 66.1 },
+        { letter: 'T', word: 'Task', at: 61.8, example: 'Improve it', exampleAt: 71.3 },
+        { letter: 'A', word: 'Action', at: 62.75, example: 'Rebuilt it\nfrom scratch', exampleAt: 73.4 },
+        { letter: 'R', word: 'Result', at: 63.6, example: '3 hours →\n10 minutes', exampleAt: 75.8 },
+      ],
+      allAt: 84.9,
     },
   },
   {

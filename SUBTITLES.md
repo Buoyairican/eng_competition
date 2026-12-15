@@ -9,7 +9,6 @@ sentence said is next to its English translation. Use it to check while watching
 - **French clips** show a faithful English translation of each sentence.
 - **Times** come from aligning the exact words on the sound of each clip (forced alignment), checked against where
   the voice starts and stops. No word is said without its subtitle on screen.
-- **Not shown**: the name of the school in scene 3 (“final-year student at …”), which could not be made out.
 
 ## Scene 1 · Being late · Abir Sakhi (English)
 
@@ -58,42 +57,48 @@ sentence said is next to its English translation. Use it to check while watching
 | 0:24.6–0:27.8 | “Yes, I understand… just to finish my points.” |
 | 0:27.9–0:32.0 | And then you can finish explaining your points, and that’s it. |
 
-## Scene 3 · Weak answers · Sifeddine El Kadiri (English)
+## Scene 3 · Weak answers · Ilyas Ezzahrioui (English)
+
+Filmed upright on his phone: it plays inside a phone frame, full length (1:37). He says « École Nationale de
+l’Aviation »; the subtitle gives the school’s real name, École Royale de l’Aviation, as the team asked. Left out as
+not certain: “or entry” at 1:19 (one transcription hears it, two do not). The STAR method is drawn beside the phone as
+he explains it: S at 0:59, T at 1:02, A and R at 1:03, his examples from 1:06 to 1:16, all four lit at 1:25.
 
 | Time | Said and on screen |
 |---|---|
-| 0:00.4–0:03.1 | Welcome! Can you introduce yourself? |
-| 0:04.2–0:06.6 | Hello! Thanks for having me today. |
-| 0:06.6–0:10.1 | My name is Sifeddine El Kadiri, final-year student |
-| 0:10.2–0:13.1 | majoring in finance and computer science. |
-| 0:13.1–0:16.4 | I’ve had many opportunities to pass interviews with schools abroad |
-| 0:16.4–0:18.9 | and with recruiting teams from different companies |
-| 0:18.9–0:21.6 | when I was looking for a final-year internship. |
-| 0:21.6–0:24.1 | And I’m here today to share my experience with you. |
-| 0:26.0–0:31.3 | In our scene, Ayoub lists his strengths but gives a vague example. |
-| 0:31.3–0:35.2 | What do you think of his answer? And how would you improve it? |
-| 0:35.2–0:40.5 | So I think Ayoub lists good qualities, |
-| 0:40.5–0:43.2 | but he does not give the jury enough evidence. |
-| 0:46.4–0:48.9 | Saying “I’ve done a lot of projects” |
-| 0:48.9–0:53.1 | does not explain the challenge, his personal contribution or the results. |
-| 0:53.1–0:57.1 | From my interviews, I prepare examples from university projects. |
-| 0:57.1–0:59.5 | I organised each answer into four parts: |
-| 0:59.5–1:03.7 | situation, my responsibility, my actions and the results. |
-| 1:03.7–1:06.9 | For instance, instead of simply saying “I am a good team player”, |
-| 1:06.9–1:10.3 | you could say: “During group project, we were falling behind schedule. |
-| 1:10.3–1:13.3 | I was responsible for combining our work, |
-| 1:13.3–1:18.2 | so I organised a meeting to identify the problems and help resolve a technical issue. |
-| 1:18.3–1:21.5 | We submit our work and application on time.” |
-| 1:21.5–1:25.4 | In this example, the answer shows teamwork through specific actions. |
-| 1:25.5–1:27.8 | If you have an accurate number, include it. |
-| 1:27.8–1:29.1 | But don’t invent it. |
-| 1:29.1–1:31.3 | A clear outcome is useful too. |
-| 1:31.9–1:36.0 | So finally, my advice to you would be to prepare a few honest examples. |
-| 1:36.1–1:38.2 | You don’t need years of experience. |
-| 1:38.3–1:43.5 | You just need a university project, a club activity or a volunteering experience |
-| 1:43.5–1:46.4 | can demonstrate your strengths. |
-| 1:48.1–1:51.9 | Perfect. Thank you for sharing your experience and advices. |
-| 1:52.7–1:56.8 | You’re welcome. Thanks for having me today. |
+| 0:00.0–0:01.4 | Hello everyone, I’m Ilyas Ezzahrioui. |
+| 0:01.5–0:03.8 | I’m a data engineer at VIC DeepTech |
+| 0:03.8–0:07.0 | and also doing a master’s at Al Akhawayn University |
+| 0:07.1–0:08.5 | in Big Data Analytics. |
+| 0:08.5–0:12.3 | So for my experience, I had several panel interviews. |
+| 0:12.3–0:14.2 | The first one that I recall was |
+| 0:15.2–0:17.8 | at the École Royale de l’Aviation, |
+| 0:18.5–0:22.2 | in which I had an interview with the four people, |
+| 0:22.2–0:24.5 | and a big company, I can’t really tell the name |
+| 0:24.5–0:27.0 | because it’s confidential, with a tech leader |
+| 0:27.0–0:29.3 | and also an HR in the same room. |
+| 0:29.3–0:33.7 | So personally, when I hear someone say in an interview |
+| 0:34.6–0:38.6 | “I’m hardworking, I’m motivated” or “I’m a good team player” |
+| 0:38.7–0:41.4 | without having to tell the details in that interview… |
+| 0:41.5–0:45.6 | So panels hear that every day, or every time, |
+| 0:45.7–0:48.7 | or even multiple times a day, and it proves nothing. |
+| 0:48.7–0:55.2 | So in order to avoid that, you need to adopt a way to tell, |
+| 0:55.2–0:57.2 | or to differentiate from others. |
+| 0:57.3–0:59.2 | I recommend using the STAR method, |
+| 0:59.2–1:01.8 | in which S stands for Situation, |
+| 1:01.8–1:04.4 | T for Task, A for Action, and Result. |
+| 1:04.5–1:05.9 | So instead, you can say, for example: |
+| 1:06.0–1:11.3 | the S, or the problem, was: our pipeline was weak. |
+| 1:11.3–1:13.3 | The task: that I had to improve it. |
+| 1:13.3–1:15.3 | The action was: rebuilt it from scratch. |
+| 1:15.4–1:18.5 | And the result was: instead of reporting, for example, |
+| 1:18.5–1:21.2 | a set of data that took three hours, |
+| 1:21.3–1:22.6 | do it in 10 minutes. |
+| 1:22.7–1:25.9 | So I highly recommend to use, for example, this STAR method. |
+| 1:25.9–1:29.7 | This will highly affect your interview, |
+| 1:29.7–1:32.3 | and your panels also, or people interviewing you, |
+| 1:32.3–1:36.3 | will be affected by what you say. |
+| 1:36.4–1:37.3 | Thank you. |
 
 ## Scene 4 · Managing anger · Youssef Ennaciri (French)
 

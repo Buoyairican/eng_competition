@@ -1,0 +1,33 @@
+hello everyone i'm ilyas ezzahrioui || Hello everyone, I’m Ilyas Ezzahrioui.
+i'm a data engineer at vic deep tech || I’m a data engineer at VIC DeepTech
+and also doing a master's at al akhawayn university || and also doing a master’s at Al Akhawayn University
+in big data analytics || in Big Data Analytics.
+so for my experience i had several panel interviews || So for my experience, I had several panel interviews.
+first one that i recall was || The first one that I recall was
+at l'ecole nationale d'aviation || at the École Royale de l’Aviation,
+in which i had an interview with the four people || in which I had an interview with the four people,
+and a big company i can't really tell the name || and a big company, I can’t really tell the name
+because it's confidential with a tech leader || because it’s confidential, with a tech leader
+and also an hr in the same room || and also an HR in the same room.
+so personally when i hear someone say in an interview || So personally, when I hear someone say in an interview
+i'm hard working i'm motivated or i'm a good team player || “I’m hardworking, I’m motivated” or “I’m a good team player”
+without having to tell the details in that interview || without having to tell the details in that interview…
+so panels hear that every day or every time || So panels hear that every day, or every time,
+or even multiple times a day and it proves nothing || or even multiple times a day, and it proves nothing.
+so in order to avoid that you need to adopt a way to tell || So in order to avoid that, you need to adopt a way to tell,
+or to differentiate from others || or to differentiate from others.
+i recommend using star method || I recommend using the STAR method,
+in which s stands for situation || in which S stands for Situation,
+t for task a for action and result || T for Task, A for Action, and Result.
+so instead you can say for example || So instead, you can say, for example:
+the s was or the problem was our pipeline was was weak || the S, or the problem, was: our pipeline was weak.
+the task that i had to improve it || The task: that I had to improve it.
+the action was rebuilt it from scratch || The action was: rebuilt it from scratch.
+and the result was instead of reporting for example || And the result was: instead of reporting, for example,
+a set of data or entry that took three hours || a set of data that took three hours,
+do it in a ten minutes || do it in 10 minutes.
+so i highly recommend to use for example this star method || So I highly recommend to use, for example, this STAR method.
+this um will highly affect uh your interview || This will highly affect your interview,
+and your panels also or people interviewing you || and your panels also, or people interviewing you,
+will be um will be affected by what you say || will be affected by what you say.
+thank you || Thank you.

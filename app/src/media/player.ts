@@ -49,6 +49,8 @@ export class Player {
   private wave: number[]
   private finish: ((r: PlayResult) => void) | null = null
   private failed = false
+  /** Called with the clip's time on every frame while it plays (drives what is drawn beside a clip). */
+  onTime: ((t: number) => void) | null = null
 
   /** `panel`: where the subtitles go beside the picture (portrait video, voice note); null puts them over the video. */
   constructor(mediaBox: HTMLElement, panel: HTMLElement | null, private expert: Expert, vtt: string, wave: number[]) {
@@ -191,6 +193,7 @@ export class Player {
   }
 
   private update(t: number, d: number, now: number): void {
+    this.onTime?.(t)
     const cue = cueAt(this.cues, t)
     if (cue !== this.shown) {
       this.shown = cue

@@ -17,7 +17,7 @@ The seven professionals, one per freeze (details in `app/content/experts.ts`):
 |---|---|---|
 | 1 · Being late | Abir Sakhi, Cybersecurity Analyst at Teleperformance | video, English |
 | 2 · Interruptions | Malak Hajjaj, Consultant at Deloitte | video, English |
-| 3 · Weak answers | Sifeddine El Kadiri, Logistics Manager at Forum GENI Entreprises | video call, English |
+| 3 · Weak answers | Ilyas Ezzahrioui, Data Engineer at VIC DeepTech | phone video (in a phone frame, with the STAR method drawn beside him), English |
 | 4 · Managing anger | Youssef Ennaciri, Head of Information Systems at Hôpital Universitaire International Cheikh Zaid | voice note, French |
 | 5 · First impressions | Taha Jaid, SOC Manager at AMANDIGITAL | video, French |
 | 6 · Asking questions | Salma El Mrharraz, Data Engineer at Ciril Group | voice note, English |
