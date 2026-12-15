@@ -481,7 +481,16 @@
 .xp-panel .card-tags .tag { height: 34px; font-size: 13px; padding: 0 14px; }
 .xp-panel .card-qr { width: 112px; height: 112px; }
 .xp-panel .card-rule { height: 1px; background: rgba(223, 243, 255, 0.14); margin: 8px 0; }
-.xp[data-layout='side'] .xp-panel .card-link { display: none; }
+/* beside a phone video or a voice note: the LinkedIn QR stays up for the whole clip, in the panel's top-right corner */
+.xp[data-layout='side'] .xp-panel .card { position: relative; }
+.xp[data-layout='side'] .xp-panel .card-head { padding-right: 160px; }
+.xp[data-layout='side'] .xp-panel .card-link { position: absolute; top: 0; right: 0; flex-direction: column; align-items: center; gap: 10px; }
+.xp[data-layout='side'] .xp-panel .card-qr { width: 124px; height: 124px; padding: 8px; box-sizing: border-box; }
+.xp[data-layout='side'] .xp-panel .card-li { align-items: center; gap: 6px; }
+.xp[data-layout='side'] .xp-panel .card-li-row { font-size: 17px; gap: 8px; }
+.xp[data-layout='side'] .xp-panel .card-li-row svg { width: 22px; height: 22px; }
+.xp[data-layout='side'] .xp-panel .card-li-url { display: none; }
+.xp[data-layout='side'] .xp-panel .card-li-hint { font-size: 11px; letter-spacing: 0.2em; }
 .xp[data-layout='side'] .xp-panel .card-head { flex-direction: row; align-items: center; gap: 26px; }
 .xp[data-layout='side'] .xp-panel .card-photo { width: 120px; height: 120px; }
 .xp[data-layout='side'] .xp-panel .card-name { font-size: 80px; }
