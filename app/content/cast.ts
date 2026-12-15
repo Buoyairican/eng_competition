@@ -30,7 +30,7 @@ export const people: Record<PersonId, Person> = {
   ayoub: person('ayoub', 'Ayoub', 'Ayoub Ennaciri', 'Candidate 1', 'Candidate 1'),
   'aya-hajjaj': person('aya-hajjaj', 'Aya', 'Aya Hajjaj', 'Candidate 2', 'Candidate 2'),
   salma: person('salma', 'Salma', 'Salma Cheddad', 'HR Manager · Panel head', 'HR Manager'),
-  'aya-nafkha': person('aya-nafkha', 'Aya Nafkha', 'Aya Ennafkha', 'Director of Operations', 'Director'),
+  'aya-nafkha': person('aya-nafkha', 'Aya Ennafkha', 'Aya Ennafkha', 'Director of Operations', 'Director'),
   siham: person('siham', 'Siham', 'Siham Salmani', 'Team Leader', 'Team Leader'),
   salah: person('salah', 'Salah', 'Salaheddine Moujahid', 'Finance Manager', 'Finance'),
   youssef: person('youssef', 'Youssef', 'Mohamed Youssef Qrayim', 'Work Psychologist', 'Psychologist'),

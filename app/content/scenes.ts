@@ -47,7 +47,7 @@ export const scenes: Scene[] = [
     label: 'Listen fully',
     question: { topic: 'Interruptions', text: 'Who is responsible when a candidate cannot finish their answers?' },
     audience: 'jury',
-    moment: { who: 'Aya Nafkha', line: 'Then say it!' },
+    moment: { who: 'Aya Ennafkha', line: 'Then say it!' },
     narrator:
       'Did you notice something? Ayoub never finishes a single sentence. Aya cuts him every time, and at the end, he just gives up. So, whose mistake is this? The interviewer’s, or the candidate’s? Let’s hear how a professional sees it.',
     videoCue: 'Let’s hear how a professional sees it.',

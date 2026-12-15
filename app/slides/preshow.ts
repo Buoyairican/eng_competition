@@ -31,7 +31,7 @@ export default defineSlide({
       const img = el('img', '', el('div', 'pf-img', t))
       img.src = `media/${p.photo}`
       img.alt = ''
-      el('div', 'pf-name', t).textContent = p.id === 'aya-hajjaj' || p.id === 'aya-nafkha' ? p.id === 'aya-hajjaj' ? 'Aya H.' : 'Aya N.' : p.name
+      el('div', 'pf-name', t).textContent = p.id === 'aya-hajjaj' || p.id === 'aya-nafkha' ? p.id === 'aya-hajjaj' ? 'Aya H.' : 'Aya E.' : p.name
       tiles.push(t)
     }
     const you = el('div', 'pf-tile is-audience', row)

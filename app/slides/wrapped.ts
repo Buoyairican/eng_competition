@@ -143,7 +143,8 @@ function jurorSlide(card: JurorCard, index: number): SlideDefinition {
       const name = el('div', 'wr-name', who)
       const nameWords = maskedWords(name, p.name)
       const role = el('div', 'wr-role', who)
-      role.textContent = `${p.role} · ${p.fullName}`
+      // The actor's full name, unless the character already goes by it.
+      role.textContent = p.fullName === p.name ? p.role : `${p.role} · ${p.fullName}`
 
       const count = el('div', 'wr-count', box)
       const before = el('div', 'wr-before', count)
